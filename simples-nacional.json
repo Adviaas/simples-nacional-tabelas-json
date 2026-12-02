@@ -1,0 +1,279 @@
+{
+  "metadata": {
+    "nome": "Tabelas Oficiais do Simples Nacional e Fator R",
+    "base_legal": "Lei Complementar nº 123/2006 (atualizada pela Lei Complementar nº 155/2016)",
+    "moeda": "BRL",
+    "sublimite_icms_iss": 3600000,
+    "teto_anual": 4800000,
+    "fator_r_minimo": 0.28,
+    "mantenedor": {
+      "nome": "Adviaas",
+      "url": "https://adviaas.com"
+    },
+    "calculadoras_gratuitas": {
+      "simples_nacional": "https://adviaas.com/calculadora-simples-nacional",
+      "fator_r": "https://adviaas.com/calculadora-fator-r-simples-nacional",
+      "comparador_regimes": "https://adviaas.com/comparador-regimes-tributarios",
+      "calculadoras_pmes": "https://adviaas.com/calculadoras-para-pmes"
+    },
+    "referencia_academica": "Boeira, R. A. A.; Silva, F. M.; Lima, B. M. B. (2024). Comparativo entre regimes tributários: análise qualitativa do planejamento tributário para uma rede varejista de acessórios para celulares do Simples Nacional. Anais da XVIII Mostra de Iniciação Científica do Cesuca, nov. 2024, pp. 824–844, ISSN 2317-5915."
+  },
+  "anexos": {
+    "I": {
+      "nome": "Anexo I",
+      "descricao": "Comércio",
+      "base_legal": "LC nº 123/2006, Anexo I (redação dada pela LC nº 155/2016)",
+      "cpp_fora_das": false,
+      "faixas": [
+        {
+          "faixa": 1,
+          "min": 0,
+          "max": 180000,
+          "aliquota_nominal": 0.04,
+          "parcela_deduzir": 0
+        },
+        {
+          "faixa": 2,
+          "min": 180000.01,
+          "max": 360000,
+          "aliquota_nominal": 0.073,
+          "parcela_deduzir": 5940
+        },
+        {
+          "faixa": 3,
+          "min": 360000.01,
+          "max": 720000,
+          "aliquota_nominal": 0.095,
+          "parcela_deduzir": 13860
+        },
+        {
+          "faixa": 4,
+          "min": 720000.01,
+          "max": 1800000,
+          "aliquota_nominal": 0.107,
+          "parcela_deduzir": 22500
+        },
+        {
+          "faixa": 5,
+          "min": 1800000.01,
+          "max": 3600000,
+          "aliquota_nominal": 0.143,
+          "parcela_deduzir": 87300
+        },
+        {
+          "faixa": 6,
+          "min": 3600000.01,
+          "max": 4800000,
+          "aliquota_nominal": 0.19,
+          "parcela_deduzir": 378000,
+          "icms_iss_fora_das": true
+        }
+      ]
+    },
+    "II": {
+      "nome": "Anexo II",
+      "descricao": "Indústria",
+      "base_legal": "LC nº 123/2006, Anexo II (redação dada pela LC nº 155/2016)",
+      "cpp_fora_das": false,
+      "faixas": [
+        {
+          "faixa": 1,
+          "min": 0,
+          "max": 180000,
+          "aliquota_nominal": 0.045,
+          "parcela_deduzir": 0
+        },
+        {
+          "faixa": 2,
+          "min": 180000.01,
+          "max": 360000,
+          "aliquota_nominal": 0.078,
+          "parcela_deduzir": 5940
+        },
+        {
+          "faixa": 3,
+          "min": 360000.01,
+          "max": 720000,
+          "aliquota_nominal": 0.1,
+          "parcela_deduzir": 13860
+        },
+        {
+          "faixa": 4,
+          "min": 720000.01,
+          "max": 1800000,
+          "aliquota_nominal": 0.112,
+          "parcela_deduzir": 22500
+        },
+        {
+          "faixa": 5,
+          "min": 1800000.01,
+          "max": 3600000,
+          "aliquota_nominal": 0.147,
+          "parcela_deduzir": 85500
+        },
+        {
+          "faixa": 6,
+          "min": 3600000.01,
+          "max": 4800000,
+          "aliquota_nominal": 0.3,
+          "parcela_deduzir": 720000,
+          "icms_iss_fora_das": true
+        }
+      ]
+    },
+    "III": {
+      "nome": "Anexo III",
+      "descricao": "Serviços e locação de bens móveis (incluindo atividades sujeitas ao Fator R com folha >= 28%)",
+      "base_legal": "LC nº 123/2006, Anexo III e art. 18, §§ 5º-B e 5º-J (redação dada pela LC nº 155/2016)",
+      "cpp_fora_das": false,
+      "faixas": [
+        {
+          "faixa": 1,
+          "min": 0,
+          "max": 180000,
+          "aliquota_nominal": 0.06,
+          "parcela_deduzir": 0
+        },
+        {
+          "faixa": 2,
+          "min": 180000.01,
+          "max": 360000,
+          "aliquota_nominal": 0.112,
+          "parcela_deduzir": 9360
+        },
+        {
+          "faixa": 3,
+          "min": 360000.01,
+          "max": 720000,
+          "aliquota_nominal": 0.135,
+          "parcela_deduzir": 17640
+        },
+        {
+          "faixa": 4,
+          "min": 720000.01,
+          "max": 1800000,
+          "aliquota_nominal": 0.16,
+          "parcela_deduzir": 35640
+        },
+        {
+          "faixa": 5,
+          "min": 1800000.01,
+          "max": 3600000,
+          "aliquota_nominal": 0.21,
+          "parcela_deduzir": 125640
+        },
+        {
+          "faixa": 6,
+          "min": 3600000.01,
+          "max": 4800000,
+          "aliquota_nominal": 0.33,
+          "parcela_deduzir": 648000,
+          "icms_iss_fora_das": true
+        }
+      ]
+    },
+    "IV": {
+      "nome": "Anexo IV",
+      "descricao": "Serviços específicos (construção civil, vigilância, limpeza, conservação e advocacia) — CPP recolhida fora do DAS",
+      "base_legal": "LC nº 123/2006, Anexo IV, art. 18, § 5º-C e art. 13, § 3º (redação dada pela LC nº 155/2016)",
+      "cpp_fora_das": true,
+      "terceiros_isento": true,
+      "faixas": [
+        {
+          "faixa": 1,
+          "min": 0,
+          "max": 180000,
+          "aliquota_nominal": 0.045,
+          "parcela_deduzir": 0
+        },
+        {
+          "faixa": 2,
+          "min": 180000.01,
+          "max": 360000,
+          "aliquota_nominal": 0.09,
+          "parcela_deduzir": 8100
+        },
+        {
+          "faixa": 3,
+          "min": 360000.01,
+          "max": 720000,
+          "aliquota_nominal": 0.102,
+          "parcela_deduzir": 12420
+        },
+        {
+          "faixa": 4,
+          "min": 720000.01,
+          "max": 1800000,
+          "aliquota_nominal": 0.14,
+          "parcela_deduzir": 39780
+        },
+        {
+          "faixa": 5,
+          "min": 1800000.01,
+          "max": 3600000,
+          "aliquota_nominal": 0.22,
+          "parcela_deduzir": 183780
+        },
+        {
+          "faixa": 6,
+          "min": 3600000.01,
+          "max": 4800000,
+          "aliquota_nominal": 0.33,
+          "parcela_deduzir": 828000,
+          "icms_iss_fora_das": true
+        }
+      ]
+    },
+    "V": {
+      "nome": "Anexo V",
+      "descricao": "Serviços intelectuais e técnicos sujeitos ao Fator R quando folha < 28%",
+      "base_legal": "LC nº 123/2006, Anexo V e art. 18, § 5º-I (redação dada pela LC nº 155/2016)",
+      "cpp_fora_das": false,
+      "faixas": [
+        {
+          "faixa": 1,
+          "min": 0,
+          "max": 180000,
+          "aliquota_nominal": 0.155,
+          "parcela_deduzir": 0
+        },
+        {
+          "faixa": 2,
+          "min": 180000.01,
+          "max": 360000,
+          "aliquota_nominal": 0.18,
+          "parcela_deduzir": 4500
+        },
+        {
+          "faixa": 3,
+          "min": 360000.01,
+          "max": 720000,
+          "aliquota_nominal": 0.195,
+          "parcela_deduzir": 9900
+        },
+        {
+          "faixa": 4,
+          "min": 720000.01,
+          "max": 1800000,
+          "aliquota_nominal": 0.205,
+          "parcela_deduzir": 17100
+        },
+        {
+          "faixa": 5,
+          "min": 1800000.01,
+          "max": 3600000,
+          "aliquota_nominal": 0.23,
+          "parcela_deduzir": 62100
+        },
+        {
+          "faixa": 6,
+          "min": 3600000.01,
+          "max": 4800000,
+          "aliquota_nominal": 0.305,
+          "parcela_deduzir": 540000,
+          "icms_iss_fora_das": true
+        }
+      ]
+    }
+  }
+}
